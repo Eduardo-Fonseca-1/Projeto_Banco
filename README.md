@@ -1,4 +1,8 @@
 README - Banco de Dados de Jogos
+Nome dos Participantes:
+Giovana Brock 
+Eduardo Fonseca 
+
 Descrição do Projeto
 
 Este projeto consiste na criação de um banco de dados relacional chamado bd_jogos, com o objetivo de armazenar informações sobre jogos e seus respectivos gêneros.
